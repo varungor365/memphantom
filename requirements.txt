@@ -1,0 +1,6 @@
+volatility3
+pycryptodome
+yara-python
+capstone
+rekall-core
+psutil
